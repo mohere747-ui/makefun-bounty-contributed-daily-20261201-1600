@@ -1,4 +1,4 @@
-// Copies BOUNTY.json to /output for the make.fun money-contributed bounty gate.
+// A Node 22 program: copies BOUNTY.json to /output for the make.fun gate.
 // A working entry of a money-contributed bounty on make.fun (Node 22, standard library only): it copies BOUNTY.json from
 // the repository root to /output/BOUNTY.json, where the gate reads it. That is all the program has to do. The entry is
 // the bounties themselves: you launch one or several bounties of your own on make.fun, each with an entry fee,
@@ -6,6 +6,7 @@
 // make.fun's own database. Nothing this program writes about the bounties is scored.
 // The BOUNTY.json this starter ships holds a placeholder address, so the gate refuses it as it stands (valid 0).
 // Replace it with your bounties' addresses before you submit.
+// See BOUNTY.json at the repository root for the list of sponsored bounties.
 // Outside the grader's container, MAKEFUN_BOT_DIR and MAKEFUN_OUTPUT_DIR stand in for /bot and /output:
 //   mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 
