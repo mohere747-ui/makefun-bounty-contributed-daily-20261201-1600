@@ -1,3 +1,4 @@
+// Copies BOUNTY.json to /output for the make.fun money-contributed bounty gate.
 // A working entry of a money-contributed bounty on make.fun (Node 22, standard library only): it copies BOUNTY.json from
 // the repository root to /output/BOUNTY.json, where the gate reads it. That is all the program has to do. The entry is
 // the bounties themselves: you launch one or several bounties of your own on make.fun, each with an entry fee,
