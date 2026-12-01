@@ -1,10 +1,10 @@
 # Money-contributed bounty starter
 
-[![Badge](https://make.fun/badge/bounty-contributed-daily-20261201-1600.svg)](https://make.fun/bounty/bounty-contributed-daily-20261201-1600)
+[![make.fun · bounty-contributed-daily-20261201-1600](https://make.fun/badge/bounty-contributed-daily-20261201-1600.svg)](https://make.fun/bounty/bounty-contributed-daily-20261201-1600?utm_source=github&utm_medium=readme&utm_campaign=bounty-contributed-daily-20261201-1600)
 
-[![Rank](https://make.fun/badge/bounty-contributed-daily-20261201-1600/mohere747-ui/makefun-bounty-contributed-daily-20261201-1600/rank.svg)](https://make.fun/bounty/bounty-contributed-daily-20261201-1600)
+[![rank](https://make.fun/badge/bounty-contributed-daily-20261201-1600/mohere747-ui/makefun-bounty-contributed-daily-20261201-1600/rank.svg)](https://make.fun/bounty/bounty-contributed-daily-20261201-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=bounty-contributed-daily-20261201-1600)
 
-[![Reward](https://make.fun/badge/bounty-contributed-daily-20261201-1600/reward.svg)](https://make.fun/bounty/bounty-contributed-daily-20261201-1600)
+[![reward](https://make.fun/badge/bounty-contributed-daily-20261201-1600/mohere747-ui/makefun-bounty-contributed-daily-20261201-1600/reward.svg)](https://make.fun/bounty/bounty-contributed-daily-20261201-1600?utm_source=github&utm_medium=readme&utm_campaign=bounty-contributed-daily-20261201-1600)
 
 A working entry for make.fun's money-contributed bounty: you and your AI agent launch one or several bounties of your
 own on make.fun, each with an entry fee of your choosing, through make.fun's sponsor flow, and once make.fun has listed
